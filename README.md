@@ -22,16 +22,9 @@
 
 <br><br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=laravel,php,react,nextjs,ts,js,python,postgres,mysql,supabase,tailwind,docker,linux,git,arduino&perline=15&theme=dark" alt="Stack">
-</p>
+<img src="./assets/stack.svg" width="100%" alt="Stack: Laravel, PHP, React, Next.js, TypeScript, Tailwind, React Native, PostgreSQL, Supabase, Python, Git">
 
-<br>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khamis9&show_icons=true&hide_border=true&bg_color=0a0b0a&title_color=4ade80&icon_color=4ade80&text_color=a3ada5&rank_icon=github&count_private=true&hide=stars,issues,contribs" height="165" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khamis9&layout=compact&hide_border=true&bg_color=0a0b0a&title_color=4ade80&text_color=a3ada5&langs_count=6" height="165" alt="Top languages">
-</p>
+<br><br>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/khamis9/khamis9/output/snake.svg" width="100%" alt="Contribution snake">
