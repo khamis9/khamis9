@@ -29,7 +29,7 @@
 <br>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khamis9&show_icons=true&hide_border=true&bg_color=0a0b0a&title_color=4ade80&icon_color=4ade80&text_color=a3ada5&rank_icon=github&count_private=true" height="165" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api?username=khamis9&show_icons=true&hide_border=true&bg_color=0a0b0a&title_color=4ade80&icon_color=4ade80&text_color=a3ada5&rank_icon=github&count_private=true&hide=stars,issues,contribs" height="165" alt="GitHub stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khamis9&layout=compact&hide_border=true&bg_color=0a0b0a&title_color=4ade80&text_color=a3ada5&langs_count=6" height="165" alt="Top languages">
 </p>
 
