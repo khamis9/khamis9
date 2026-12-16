@@ -1,5 +1,5 @@
 <a href="https://khamiso.dev">
-  <img src="./assets/header.svg" width="100%" alt="Hussein Khamis, full-stack developer">
+  <img src="./assets/header.svg?v=3" width="100%" alt="Hussein Khamis, full-stack developer">
 </a>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 <br>
 
-<img src="./assets/terminal.svg" width="100%" alt="whoami: Hussein Khamis, full-stack developer from Beirut">
+<img src="./assets/terminal.svg?v=3" width="100%" alt="whoami: Hussein Khamis, full-stack developer from Beirut">
 
 <br><br>
 
@@ -22,12 +22,18 @@
 
 <br><br>
 
-<img src="./assets/stack.svg" width="100%" alt="Stack: Laravel, PHP, React, Next.js, TypeScript, Tailwind, React Native, PostgreSQL, Supabase, Python, Git">
+<img src="./assets/stack.svg?v=3" width="100%" alt="Stack: Laravel, PHP, React, Next.js, TypeScript, Tailwind, React Native, PostgreSQL, Supabase, Python, Git">
 
 <br><br>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/khamis9/khamis9/output/snake.svg" width="100%" alt="Contribution snake">
 </p>
+
+<a href="https://khamiso.dev/#contact">
+  <img src="./assets/cta.svg" width="100%" alt="Got a project? Let's build it. khamiso.dev/#contact">
+</a>
+
+<br><br>
 
 <p align="center"><sub><code>&lt;kham;s&gt;</code> building things people actually use</sub></p>
