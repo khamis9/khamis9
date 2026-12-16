@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="406" viewBox="0 0 1200 406">
+<style>
+text{font:500 20px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.p{fill:#4ade80;opacity:0;animation:in .01s forwards}
+.c{fill:#f2f4f2}
+.o{fill:#a3ada5;opacity:0;animation:in .25s forwards}
+.d{fill:#4ade80;opacity:0;animation:in .25s forwards}
+.t{font:500 15px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;fill:#5d665f}
+.cur{fill:#4ade80;opacity:0;animation:in .01s forwards,blink 1s steps(1) infinite}
+@keyframes in{to{opacity:1}}
+@keyframes blink{50%{fill-opacity:0}}
+@keyframes tw{to{width:var(--w)}}
+</style>
+<defs><clipPath id="c0"><rect x="96" y="74" height="30" width="0" style="animation:tw 0.27s steps(6) 0.55s forwards;--w:76px"/></clipPath><clipPath id="c2"><rect x="96" y="134" height="30" width="0" style="animation:tw 0.49s steps(11) 1.34s forwards;--w:136px"/></clipPath><clipPath id="c5"><rect x="96" y="224" height="30" width="0" style="animation:tw 0.54s steps(12) 2.48s forwards;--w:148px"/></clipPath><clipPath id="c7"><rect x="96" y="284" height="30" width="0" style="animation:tw 0.58s steps(13) 3.54s forwards;--w:160px"/></clipPath></defs>
+<rect x=".5" y=".5" width="1199" height="405" rx="16" fill="#0a0b0a" stroke="#16a34a" stroke-opacity=".3"/>
+<line x1="0" x2="1200" y1="52" y2="52" stroke="#16a34a" stroke-opacity=".18"/>
+<circle cx="34" cy="26" r="6" fill="#2a2f2b"/><circle cx="56" cy="26" r="6" fill="#2a2f2b"/><circle cx="78" cy="26" r="6" fill="#16a34a"/>
+<text x="600.0" y="31" text-anchor="middle" class="t">hussein@khamiso.dev: ~</text>
+<text x="44" y="96" class="p" style="animation-delay:0.40s">~ $</text><g clip-path="url(#c0)"><text x="96" y="96" class="c">whoami</text></g><text x="44" y="126" class="o" style="animation-delay:1.07s">Hussein Khamis, full-stack developer from Beirut, Lebanon</text><text x="44" y="156" class="p" style="animation-delay:1.19s">~ $</text><g clip-path="url(#c2)"><text x="96" y="156" class="c">cat now.txt</text></g><text x="44" y="186" class="o" style="animation-delay:2.08s">presales engineer @ ProIT, freelancing since 2024</text><text x="44" y="216" class="o" style="animation-delay:2.21s">building Dari, a property management app for Lebanese United Company</text><text x="44" y="246" class="p" style="animation-delay:2.33s">~ $</text><g clip-path="url(#c5)"><text x="96" y="246" class="c">ls ./shipped</text></g><text x="44" y="276" class="d" style="animation-delay:3.27s">zawaya-erp/  farchat-pos/  kidz-corner/  zullit-onboarding/  ma3akband/</text><text x="44" y="306" class="p" style="animation-delay:3.39s">~ $</text><g clip-path="url(#c7)"><text x="96" y="306" class="c">echo $CONTACT</text></g><text x="44" y="336" class="o" style="animation-delay:4.37s">khamiso.dev  ·  khamishussein2003@gmail.com</text><text x="44" y="366" class="p" style="animation-delay:4.49s">~ $</text><rect x="96" y="349" width="11" height="21" class="cur" style="animation-delay:4.49s,4.49s"/>
+</svg>
